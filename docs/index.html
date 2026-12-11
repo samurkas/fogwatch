@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fogwatch · Lighthouse Tactics</title>
+<meta name="description" content="Fogwatch is a real-time lighthouse tactics game for Android. Relight the lost lighthouses before the pirates reach your port.">
+<style>
+:root{--ink:#0b1730;--sea:#12284d;--gold:#ffd24a;--mist:#dbe8ff;--red:#ff6b5e}
+*{box-sizing:border-box;margin:0}
+body{font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:radial-gradient(1200px 700px at 50% -10%,#1d4478,var(--ink));color:var(--mist);line-height:1.6}
+a{color:var(--gold)}
+.wrap{max-width:980px;margin:0 auto;padding:0 22px}
+header{padding:70px 0 40px;text-align:center}
+h1{font-size:clamp(3rem,10vw,6rem);letter-spacing:.02em;color:var(--gold);text-shadow:0 6px 0 #0006;line-height:1}
+.sub{margin-top:10px;font-size:1.25rem;opacity:.85}
+.lang{margin-top:26px;display:inline-flex;gap:8px}
+.lang button{background:#ffffff14;color:var(--mist);border:1px solid #ffffff30;padding:8px 18px;border-radius:999px;font-size:1rem;cursor:pointer}
+.lang button.on{background:var(--gold);color:var(--ink);border-color:var(--gold);font-weight:700}
+.shots{display:flex;gap:22px;justify-content:center;flex-wrap:wrap;margin:36px 0 10px}
+.shots img{width:min(300px,42vw);border-radius:22px;border:3px solid #ffffff25;box-shadow:0 18px 50px #0008}
+.shots img:nth-child(2){margin-top:34px}
+h2{color:var(--gold);margin:46px 0 14px;font-size:1.7rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
+.card{background:#ffffff0d;border:1px solid #ffffff1f;border-radius:16px;padding:18px 20px}
+.card b{color:#fff;display:block;margin-bottom:4px}
+.pill{display:inline-block;background:var(--red);color:#fff;border-radius:8px;padding:1px 9px;font-weight:700;font-size:.85rem}
+footer{margin:70px 0 40px;text-align:center;opacity:.7;font-size:.95rem}
+[data-l]{display:none}
+html[data-lang=en] [data-l=en],html[data-lang=tr] [data-l=tr]{display:block}
+html[data-lang=en] span[data-l=en],html[data-lang=tr] span[data-l=tr]{display:inline}
+</style>
+</head>
+<body>
+<header class="wrap">
+  <h1>Fogwatch</h1>
+  <p class="sub"><span data-l="en">Lighthouse Tactics</span><span data-l="tr">Fener Adaları</span></p>
+  <div class="lang"><button id="b-en">English</button><button id="b-tr">Türkçe</button></div>
+  <div class="shots"><img src="img/menu.png" alt="Fogwatch main menu"><img src="img/game.png" alt="Fogwatch gameplay"></div>
+</header>
+<main class="wrap">
+  <p data-l="en" style="font-size:1.2rem;text-align:center;max-width:640px;margin:0 auto">The islands are lost in fog. Relight the lost lighthouses before the pirates reach your port.</p>
+  <p data-l="tr" style="font-size:1.2rem;text-align:center;max-width:640px;margin:0 auto">Adalar sisle kaplı. Korsanlar limanına ulaşmadan kayıp fenerleri yeniden yak.</p>
+
+  <h2><span data-l="en">How it plays</span><span data-l="tr">Nasıl oynanır</span></h2>
+  <div class="grid">
+    <div class="card"><b data-l="en">Real-time, no turns</b><b data-l="tr">Gerçek zamanlı, tur yok</b>
+      <span data-l="en">Oil trickles in, cards refill instantly, and the pirates move on a visible countdown. Read the red arrows and react.</span>
+      <span data-l="tr">Yağ zamanla dolar, kartların yenilenir, korsanlar geri sayımla hareket eder. Kırmızı oklara bak, önlem al.</span></div>
+    <div class="card"><b data-l="en">Fog and light</b><b data-l="tr">Sis ve ışık</b>
+      <span data-l="en">Scout the fog, build lighthouses, and remember: pirates can't enter light.</span>
+      <span data-l="tr">Sisi aç, fener kur ve unutma: korsanlar ışığa giremez.</span></div>
+    <div class="card"><b data-l="en">Cards with a plan</b><b data-l="tr">Planlı kartlar</b>
+      <span data-l="en">Buoys, smoke, cannons, volleys, wind. Each pirate type needs a different answer.</span>
+      <span data-l="tr">Şamandıra, sis bombası, top, yaylım, rüzgâr. Her korsan türü farklı bir cevap ister.</span></div>
+    <div class="card"><b data-l="en">60 levels, 4 chapters</b><b data-l="tr">60 bölüm, 4 bölge</b>
+      <span data-l="en">Storms, night levels, and a <span class="pill">KRAKEN</span> boss at the end of each chapter.</span>
+      <span data-l="tr">Fırtınalar, gece bölümleri ve her bölgenin sonunda <span class="pill">KRAKEN</span> canavarı.</span></div>
+    <div class="card"><b data-l="en">Grow your fleet</b><b data-l="tr">Filonu geliştir</b>
+      <span data-l="en">Workshop upgrades, four captains, a daily chest, a daily challenge and endless mode.</span>
+      <span data-l="tr">Atölye geliştirmeleri, dört kaptan, günlük sandık, günlük görev ve sonsuz mod.</span></div>
+    <div class="card"><b data-l="en">Made for phones</b><b data-l="tr">Telefon için yapıldı</b>
+      <span data-l="en">One-hand play, big readable buttons, Turkish and English.</span>
+      <span data-l="tr">Tek elle oynanır, büyük ve okunaklı düğmeler, Türkçe ve İngilizce.</span></div>
+  </div>
+</main>
+<footer class="wrap">© Samurkas · Fogwatch</footer>
+<script>
+function setLang(l){document.documentElement.dataset.lang=l;document.getElementById('b-en').className=l=='en'?'on':'';document.getElementById('b-tr').className=l=='tr'?'on':'';localStorage.lang=l}
+document.getElementById('b-en').onclick=()=>setLang('en');document.getElementById('b-tr').onclick=()=>setLang('tr');
+setLang(localStorage.lang||((navigator.language||'').startsWith('tr')?'tr':'en'));
+</script>
+</body>
+</html>

@@ -1,0 +1,9 @@
+# Graphify sadece oyun kodunu ve tasarım belgelerini tarasın.
+# Görseller, sesler, modeller ve Unity'nin ürettiği klasörler hariç.
+/*
+!/Assets/
+!/docs/
+/Assets/*
+!/Assets/Scripts/
+/docs/Licenses/
+*.meta
